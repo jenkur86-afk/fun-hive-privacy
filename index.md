@@ -1,3 +1,8 @@
+---
+layout: default
+title: Privacy Policy
+---
+
 # Privacy Policy for FunHive
 
 **Last Updated: November 18, 2025**
